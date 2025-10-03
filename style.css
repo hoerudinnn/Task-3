@@ -1,0 +1,85 @@
+body.dark-theme {
+  background-color: #111;
+  color: #fff;
+}
+
+body.light-theme {
+  background-color: #f9f9f9;
+  color: #222;
+}
+
+.navbar, footer {
+  transition: background 0.3s, color 0.3s;
+}
+
+.hero {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #000, #333);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Hero image fix */
+.hero-img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;   /* Biar proporsional */
+  border-radius: 50%;
+  border: 4px solid #fff;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.5);
+}
+h2.fw-bold.text-center.mb-4 {
+  color: #000; /* contoh biar tulisannya hitam */
+  letter-spacing: 1px;
+}
+.project-card {
+  background: #222;
+  color: #fff;
+  border-radius: 12px;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+/* Project images */
+.project-img {
+  height: 200px;
+  object-fit: cover;   /* Biar gambar tidak gepeng */
+  border-bottom: 2px solid #eee;
+}
+.project-card:hover {
+  transform: translateY(-10px);
+  background: #444;
+}
+
+/* Footer */
+.footer-link {
+  text-decoration: none;
+  color: #aaa;
+  display: block;
+  margin-bottom: 5px;
+}
+.footer-link:hover { color: #fff; }
+
+.footer-icon {
+  font-size: 1.5rem;
+  margin-right: 10px;
+  color: #aaa;
+}
+.footer-icon:hover { color: #fff; }
+
+/* Scroll to top */
+#scrollTopBtn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #fff700;
+  border: none;
+  color: rgb(255, 0, 0);
+  padding: 10px 14px;
+  border-radius: 50%;
+  font-size: 1.2rem;
+  display: none;
+  cursor: pointer;
+  z-index: 1000;
+}
+#scrollTopBtn:hover {
+  background: #0056b3;
+}
